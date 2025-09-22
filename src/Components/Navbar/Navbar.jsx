@@ -8,7 +8,7 @@ import search_w  from "../../assets/search-w.png"
 const Navbar = () => {
     return(
         <div className="navbar">
-            <img src="" className="logo" alt="" />
+            <img src={logo_black} className="logo" alt="" />
             <ul>
                 <li>Home</li>
                 <li>Products</li>
@@ -17,9 +17,9 @@ const Navbar = () => {
             </ul>
             <div className="search-box">
                 <input type="text" placeholder="Search" />
-                <img src="" alt="" />    
+                <img src = {search_b} alt="" />    
             </div>
-            <img src="" alt="" className="toggle-icon"/>
+            <img src={night} alt="" className="toggle-icon"/>
         </div>
     )
 }
