@@ -17,7 +17,7 @@ const Navbar = () => {
             </ul>
             <div className="search-box">
                 <input type="text" placeholder="Search" />
-                <img src = {search_b} alt="" />    
+                <img src = {search_w} alt="" />    
             </div>
             <img src={night} alt="" className="toggle-icon"/>
         </div>
