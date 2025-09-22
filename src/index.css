@@ -9,4 +9,9 @@
   width: 100vw;
   height: 100vh;
   background: #ced8ff;
+  transition: .5s;
+}
+.container.dark {
+  background: #222;
+
 }
