@@ -3,8 +3,9 @@ import './App.css'
 import Navbar from './Components/Navbar/Navbar'
 
 function App() {
-  const current_theme = localStorage.getItem('')
-  const [theme, setTheme]  =  useState('light')
+
+  const current_theme = localStorage.getItem('current_theme')
+  const [theme, setTheme]  =  useState(current_theme ? current_theme : 'light') 
   return (
     <div className={`container ${theme}`}>
       <Navbar theme = {theme} setTheme = {setTheme}/>
