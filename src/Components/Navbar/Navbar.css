@@ -54,3 +54,9 @@ ul li {
     width: 20px;
     cursor: pointer;
 }
+
+.dark .navbar {
+    background: #000;
+    color: #fff;
+    
+}
