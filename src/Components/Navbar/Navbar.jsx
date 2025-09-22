@@ -8,6 +8,10 @@ const Navbar = () => {
                 <li>Features</li>
                 <li>About</li>
             </ul>
+            <div className="search-box">
+                <input type="text" placeholder="Search" />
+                <img src="" alt="" />    
+            </div>
         </div>
     )
 }
