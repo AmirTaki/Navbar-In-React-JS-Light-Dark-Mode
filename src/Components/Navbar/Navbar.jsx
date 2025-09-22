@@ -8,11 +8,11 @@ import search_w  from "../../assets/search-w.png"
 import "./Navbar.css"
 const Navbar = ({theme, setTheme}) => {
     const toggleMode = () => {
-        setTheme(theme == "light" ? "dark" : "listh")
+        setTheme(theme == "light" ? "dark" : "light")
     }
     return(
         <div className="navbar">
-            <img src={logo_black} className="logo" alt="" />
+            <img src={theme === "light" ? logo_white : logo_black} className="logo" alt="" />
             <ul>
                 <li>Home</li>
                 <li>Products</li>
