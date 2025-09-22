@@ -1,3 +1,4 @@
+import { useState } from "react"
 import day  from "../../assets/day.png"
 import logo_black  from "../../assets/logo-black.png"
 import logo_white  from "../../assets/logo-white.png"
@@ -5,7 +6,10 @@ import night  from "../../assets/night.png"
 import search_b  from "../../assets/search-b.png"
 import search_w  from "../../assets/search-w.png"
 import "./Navbar.css"
-const Navbar = () => {
+const Navbar = ({theme, setTheme}) => {
+    const toggleMode = () => {
+        setTheme(theme == "light" ? "dark" : "listh")
+    }
     return(
         <div className="navbar">
             <img src={logo_black} className="logo" alt="" />
