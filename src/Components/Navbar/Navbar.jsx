@@ -12,6 +12,7 @@ const Navbar = () => {
                 <input type="text" placeholder="Search" />
                 <img src="" alt="" />    
             </div>
+            <img src="" alt="" className="toggle-icon"/>
         </div>
     )
 }
