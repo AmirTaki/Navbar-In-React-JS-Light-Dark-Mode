@@ -3,7 +3,10 @@ const Navbar = () => {
         <div className="navbar">
             <img src="" className="logo" alt="" />
             <ul>
-                <li></li>
+                <li>Home</li>
+                <li>Products</li>
+                <li>Features</li>
+                <li>About</li>
             </ul>
         </div>
     )
