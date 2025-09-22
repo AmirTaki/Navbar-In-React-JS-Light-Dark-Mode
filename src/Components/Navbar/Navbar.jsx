@@ -12,7 +12,7 @@ const Navbar = ({theme, setTheme}) => {
     }
     return(
         <div className="navbar">
-            <img src={logo_black}className="logo" alt="" />
+            <img src={theme === "light" ? logo_black : logo_white}className="logo" alt="" />
             <ul>
                 <li>Home</li>
                 <li>Products</li>
