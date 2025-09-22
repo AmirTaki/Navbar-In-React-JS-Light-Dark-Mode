@@ -11,3 +11,9 @@
     width: 160px;
     cursor:pointer
 }
+
+ul {
+    flex: 1;   
+    list-style: none;
+    text-align: center;
+}
