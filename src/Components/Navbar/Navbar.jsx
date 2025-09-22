@@ -1,7 +1,10 @@
 const Navbar = () => {
     return(
         <div className="navbar">
-            <h1>Navbar</h1>
+            <img src="" className="logo" alt="" />
+            <ul>
+                <li></li>
+            </ul>
         </div>
     )
 }
