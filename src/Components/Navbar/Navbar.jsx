@@ -1,3 +1,9 @@
+import day  from "../../assets/day.png"
+import logo_black  from "../../assets/logo-black.png"
+import logo_white  from "../../assets/logo-white.png"
+import night  from "../../assets/night.png"
+import logo  from "../../assets/"
+
 const Navbar = () => {
     return(
         <div className="navbar">
