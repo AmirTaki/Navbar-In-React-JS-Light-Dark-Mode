@@ -67,5 +67,10 @@ ul li {
 }
 
 .dark .search-box input {
-    background-color: #fff;
+    color : #222;
 }
+
+.dark .search-box input::placeholder {
+    color : #222;
+}
+
