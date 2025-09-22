@@ -47,3 +47,6 @@ ul li {
     font-size: 18px;
     font-weight: 200px;
 }
+.search-box input::placeholder{
+    color: #fff;
+}
