@@ -1,8 +1,8 @@
 const Navbar = () => {
     return(
-        <>
-            Navbar
-        </>
+       <div>
+        <h1>Navbar</h1>
+       </div>
     )
 }
 
