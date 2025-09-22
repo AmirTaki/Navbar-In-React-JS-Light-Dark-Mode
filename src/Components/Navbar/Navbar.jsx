@@ -25,7 +25,7 @@ const Navbar = ({theme, setTheme}) => {
             </div>
             <img
                 onClick={() => {toggleMode()}}
-                src={night} alt="" className="toggle-icon"/>
+                src={theme === "light" ? night : day}alt="" className="toggle-icon"/>
         </div>
     )
 }
