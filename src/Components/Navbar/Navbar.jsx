@@ -4,7 +4,7 @@ import logo_white  from "../../assets/logo-white.png"
 import night  from "../../assets/night.png"
 import search_b  from "../../assets/search-b.png"
 import search_w  from "../../assets/search-w.png"
-
+import "./Navbar.css"
 const Navbar = () => {
     return(
         <div className="navbar">
