@@ -50,3 +50,7 @@ ul li {
 .search-box input::placeholder{
     color: #fff;
 }
+.search-box img {
+    width: 20px;
+    cursor: pointer;
+}
