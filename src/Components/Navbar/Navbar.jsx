@@ -23,7 +23,9 @@ const Navbar = ({theme, setTheme}) => {
                 <input type="text" placeholder="Search" />
                 <img src = {search_w} alt="" />    
             </div>
-            <img src={night} alt="" className="toggle-icon"/>
+            <img
+                onCanPlay={() => {toggleMode()}}
+                src={night} alt="" className="toggle-icon"/>
         </div>
     )
 }
