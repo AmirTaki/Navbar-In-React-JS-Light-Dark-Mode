@@ -1,8 +1,9 @@
+import { useState } from 'react'
 import './App.css'
 import Navbar from './Components/Navbar/Navbar'
 
 function App() {
-
+  const [theme, setTheme]  =  useState('light')
   return (
     <div className='container'>
       <Navbar />
