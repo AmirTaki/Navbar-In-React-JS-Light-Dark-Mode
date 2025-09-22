@@ -4,3 +4,9 @@
   box-shadow: border-box;
   font-family:  sans-serif;
 }
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  background: #ced8ff;
+}
